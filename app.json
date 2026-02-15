@@ -25,6 +25,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "golf-practice-tracker",
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
